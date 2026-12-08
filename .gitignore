@@ -1,0 +1,17 @@
+# segredos: nunca enviar para o GitHub
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# editor
+.vscode/
+.idea/
