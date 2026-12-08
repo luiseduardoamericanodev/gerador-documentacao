@@ -63,9 +63,11 @@ with st.sidebar:
 st.title("Gerador Inteligente de Documentação")
 st.write("Analise arquivos Python, JavaScript, HTML e CSS e gere a documentação do projeto com a ajuda do Gemini.")
 
-st.info("Este é um projeto de demonstração. Para ver funcionando, digite **exemplos** no campo abaixo e clique em **Analisar**.")
-
-entrada = st.text_input("Caminho de um arquivo ou pasta", placeholder="Digite: exemplos")
+entrada = st.text_input(
+    "Caminho de um arquivo ou pasta",
+    placeholder="Para testar, use: exemplos",
+    help="Para testar, digite exemplos. Rodando no seu computador, cole o caminho completo de um arquivo ou pasta.",
+)
 
 if st.button("Analisar", type="primary"):
     caminho = entrada.strip().strip("\"'")
